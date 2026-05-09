@@ -1,0 +1,47 @@
+================================================================================
+  SEPARADOR DE PISTAS (Demucs) - uso portable / compartir
+================================================================================
+
+QUE INCLUYE ESTA CARPETA
+  - separate.py, gui.py, stem_mixer.py, youtube_*.py   programa, mezcla y YouTube
+  - requirements.txt          lista de dependencias
+  - INSTALAR.bat               primera vez: crea el entorno y descarga todo
+  - INICIAR.bat                abre la interfaz grafica
+  - abrir_interfaz.bat         llama a INICIAR.bat (mismo resultado)
+
+QUIEN RECIBA LA CARPETA (Windows)
+  1) Instalar Python 3.12 desde https://www.python.org/downloads/
+     - Activar la opcion "Add python.exe to PATH".
+
+  2) Copiar esta carpeta completa al PC (USB, Drive, zip descomprimido, etc.).
+     No hace falta instalar "como programa"; puede vivir en Escritorio o Documentos.
+
+  3) Doble clic en INSTALAR.bat  (solo la primera vez; necesita Internet).
+     Puede tardar bastante y ocupar ~2 GB en disco.
+
+  4) Doble clic en INICIAR.bat   para abrir la ventana del separador.
+
+  Pestanas: Separar (Demucs); Mezcla (stems); YouTube MP3 / Video YouTube (yt-dlp).
+
+  Para MP3 y video de YouTube necesitas FFmpeg instalado y en el PATH de Windows
+  (conversion y union de audio/video). yt-dlp se instala con pip / INSTALAR.bat.
+
+  Si actualizaste el proyecto, ejecuta de nuevo INSTALAR.bat o pip install -r requirements.txt
+
+  Usa la descarga solo con contenido que tengas derecho a copiar.
+
+  La primera vez que separes una cancion, el modelo se descarga de Internet;
+  luego puedes trabajar sin conexion.
+
+QUE NO HAY QUE COPIAR (opcional, para ahorrar espacio al compartir)
+  - Carpeta .venv     (se vuelve a crear con INSTALAR.bat)
+  - Carpeta separated  (son solo resultados tuyos)
+  - __pycache__
+
+PROBLEMAS
+  - Si INICIAR no abre ventana: prueba a ejecutar desde consola
+      .venv\Scripts\python.exe gui.py
+    y lee el mensaje de error.
+  - Antivirus: la primera ejecucion puede ser lenta al analizar PyTorch.
+
+================================================================================

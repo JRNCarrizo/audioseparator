@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+demucs>=4.0.0
+scipy>=1.10.0
+librosa>=0.10.0
+soundfile>=0.12
+sounddevice>=0.5.0
+customtkinter>=5.2
+yt-dlp>=2024.1.0
+# TorchAudio 2.9+ guarda WAV solo con TorchCodec (requiere FFmpeg/DLLs extra en Windows).
+torch==2.4.1+cpu
+torchaudio==2.4.1+cpu
